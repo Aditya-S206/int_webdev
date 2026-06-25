@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.vscode/
+.git/
+__pycache__/
+*.pyc
